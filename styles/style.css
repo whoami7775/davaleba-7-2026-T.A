@@ -1,0 +1,193 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.way {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    background-position: top;
+}
+
+.car2 {
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    position: absolute;
+    top: 65%;
+    left: 75%;
+    animation: car 10s infinite;
+}
+
+.car {
+    width: 300px;
+    height: 150px;
+    object-fit: cover;
+    position: absolute;
+    top: 53%;
+    right: 75%;
+    animation: car2 10s infinite;
+}
+
+.man {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    position: absolute;
+    top: 42%;
+    right: 90%;
+    animation: man 50s infinite;
+}
+
+.flower {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    position: absolute;
+    top: 85%;
+    left: 60%;
+    animation: flower 7s infinite;
+}
+
+.flower2 {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    position: absolute;
+    top: 85%;
+    left: 28%;
+    animation: flower 7s infinite;
+    animation-delay: 1.5s;
+}
+
+.flower3 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 87%;
+    left: 16%;
+    animation: flower 7s infinite;
+    animation-delay: 1s;
+}
+
+.flower4 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 87%;
+    left: 35%;
+    animation: flower 7s infinite;
+    animation-delay: 2s;
+}
+
+.flower5 {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 87%;
+    left: 72%;
+    animation: flower 7s infinite;
+    animation-delay: 2.5s;
+}
+
+.bush {
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 81%;
+    left: 42%;
+    animation: flower 7s infinite;
+}
+
+.bush2 {
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 85%;
+    left: 0%;
+    animation: flower 7s infinite;
+}
+
+.bush3 {
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    position: absolute;
+    top: 85%;
+    left: 85%;
+    animation: flower 7s infinite;
+}
+
+.bird {
+    width: 350px;
+    height: 200px;
+    object-fit: cover;
+    position: absolute;
+    top: 5%;
+    left: 40%;
+    animation: birds 10s infinite;
+}
+
+@keyframes car {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    100% {
+        transform: translate(-1100px, 0);
+    }
+}
+
+@keyframes car2 {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    100% {
+        transform: translate(1100px, 0);
+    }
+}
+
+@keyframes man {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    100% {
+        transform: translate(1100px, 0);
+    }
+}
+
+@keyframes birds {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    50% {
+        transform: translate(50px, 0px);
+    }
+
+    100% {
+        transform: translate(0px, 0);
+    }
+}
+
+@keyframes flower {
+    0% {
+        transform: translate(0px, 0px);
+    }
+
+    50% {
+        transform: translate(9px, 0px);
+    }
+
+    100% {
+        transform: translate(0px, 0);
+    }
+}
